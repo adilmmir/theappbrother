@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "dreamwisdom",
+    "name": "DreamWisdom",
+    "category": "Reflection & discovery",
+    "filter": "discovery",
+    "tag": "ISLAMIC DREAM DICTIONARY",
+    "headline": "A little wisdom.<br>A world of dreams.",
+    "description": "Explore Islamic dream meanings, follow related symbols and keep a personal journal. A quiet space for the things you remember.",
+    "icon": "dreamwisdom-icon.png",
+    "screen": "dreamwisdom-home.jpg",
+    "play": "com.theappbrother.dreamwisdom",
+    "policy": "privacy.html#dreamwiser",
+    "status": "On Google Play",
+    "features": [
+      "4,437 dictionary entries",
+      "Offline dictionary",
+      "Local dream journal"
+    ],
+    "note": "DreamWisdom is intended for ages 13+. Meanings are possibilities for reflection, not certain predictions, medical advice or religious rulings.",
+    "gallery": [
+      [
+        "dreamwisdom-home.jpg",
+        "Put the night into words",
+        "DreamWisdom dream entry screen"
+      ],
+      [
+        "dreamwisdom-dictionary.jpg",
+        "Follow a symbol",
+        "DreamWisdom searchable dictionary"
+      ],
+      [
+        "dreamwisdom-journal.jpg",
+        "Keep a little of the night",
+        "DreamWisdom local journal screen"
+      ]
+    ],
+    "gallerynote": "Captured from the working 0.2.3 browser interface. Android advertising and Google Play controls are not shown; the installed app may differ.",
+    "steps": [
+      [
+        "Remember",
+        "Write the people, objects and details that stayed with you. Matching runs on your device.",
+        "dreamwisdom-home.jpg"
+      ],
+      [
+        "Explore",
+        "Search the bundled dictionary and read original passages, alternative meanings and related references.",
+        "dreamwisdom-dictionary.jpg"
+      ],
+      [
+        "Reflect",
+        "Save a dream to your local journal and return to it in your own time. No account is required.",
+        "dreamwisdom-journal.jpg"
+      ]
+    ],
+    "faq": [
+      [
+        "What is DreamWisdom?",
+        "An Android Islamic dream dictionary with 4,437 imported entry titles, symbol matching and a personal dream journal. Its source material comes from a book attributed to Ibn Sirin."
+      ],
+      [
+        "Does it work offline?",
+        "The bundled dictionary, dream matching and local journal work on your device. Advertising and advertising privacy services use the internet."
+      ],
+      [
+        "Does it use online AI?",
+        "Dream matching uses the bundled dictionary on your device. Dream text is not sent to an online AI service."
+      ],
+      [
+        "Where are journal entries stored?",
+        "Saved dreams are stored locally in the app’s private storage. There is no cloud synchronization. Read the privacy policy for deletion controls and advertising details."
+      ]
+    ],
+    "history": [
+      [
+        "0.2.3",
+        "Android compatibility refinements",
+        [
+          "Updated Android libraries and safe-area handling around system bars, cutouts and the keyboard.",
+          "Retained the redesigned interface, local journal and optional Play update flow."
+        ]
+      ],
+      [
+        "0.2.2",
+        "Optional in-app updates",
+        [
+          "Added a supported Google Play update offer when an eligible newer release is available.",
+          "Users can decline and continue; an available download can be installed after a restart."
+        ]
+      ],
+      [
+        "0.2.1",
+        "Advertising configuration update",
+        [
+          "Aligned production advertising with the Play-linked AdMob inventory.",
+          "Preserved journal storage and dictionary content."
+        ]
+      ],
+      [
+        "0.2.0",
+        "Courtyard at Night redesign",
+        [
+          "Redesigned launch, dictionary, results, journal and settings with arch framing and a moonlit courtyard illustration.",
+          "Preserved existing local journals and dictionary passages."
+        ]
+      ],
+      [
+        "0.1.5",
+        "Advertising configuration correction",
+        [
+          "Prepared a corrected production advertising configuration while preserving the existing interface and local data."
+        ]
+      ],
+      [
+        "0.1.3",
+        "Advertising placement and release update",
+        [
+          "Updated screen-based banner routing and release code shrinking."
+        ]
+      ],
+      [
+        "0.1.2",
+        "Android library maintenance",
+        [
+          "Updated the Android Fragment dependency; dictionary, storage and branding were retained."
+        ]
+      ],
+      [
+        "0.1.1",
+        "Android API 36 update",
+        [
+          "Updated Android target support and shared safe-area handling for app content and native advertisements."
+        ]
+      ],
+      [
+        "0.1.0",
+        "The original DreamWisdom",
+        [
+          "Introduced the offline dictionary, symbol matching, alternative interpretations and on-device guest journal."
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "tracedeck",
+    "name": "TraceDeck",
+    "category": "Everyday utilities",
+    "filter": "tools",
+    "tag": "DEVICE HEALTH CHECK",
+    "headline": "Your phone.<br>A clearer picture.",
+    "description": "Battery information, screen time, network insights and guided device checks. Make sense of your Android phone in one dashboard.",
+    "icon": "tracedeck-icon.png",
+    "screen": "tracedeck-home-mobile.png",
+    "play": "com.tracedeck.devicehealth",
+    "policy": "tracedeck-device-health-check-privacy.html",
+    "status": "On Google Play",
+    "features": [
+      "Battery information",
+      "Usage insights",
+      "Guided device checks"
+    ],
+    "note": "The device health score is a signal-based estimate. It does not measure battery capacity, certify hardware health or predict failure.",
+    "gallery": [
+      [
+        "tracedeck-startup-mobile.png",
+        "A clear start",
+        "TraceDeck startup screen"
+      ],
+      [
+        "tracedeck-home-mobile.png",
+        "Your daily overview",
+        "TraceDeck home dashboard"
+      ],
+      [
+        "tracedeck-battery-mobile.png",
+        "Understand your battery",
+        "TraceDeck battery insights screen"
+      ],
+      [
+        "tracedeck-screen-time-mobile.png",
+        "See your screen time",
+        "TraceDeck screen time screen"
+      ],
+      [
+        "tracedeck-network-mobile.png",
+        "Explore your connection",
+        "TraceDeck network speed test screen"
+      ],
+      [
+        "tracedeck-checks-mobile.png",
+        "Check the essentials",
+        "TraceDeck guided device checks screen"
+      ],
+      [
+        "tracedeck-settings-mobile.png",
+        "Make it yours",
+        "TraceDeck settings screen"
+      ],
+      [
+        "tracedeck-stability-mobile.png",
+        "Explore app stability",
+        "TraceDeck app stability screen"
+      ]
+    ],
+    "gallerynote": "Mobile showcase screens supplied by The App Brother. Readings shown are examples, not measurements of your phone. The installed interface and available features may vary by version and device.",
+    "steps": [
+      [
+        "Get an overview",
+        "Open Home for battery, storage, memory and screen-time cards in one place.",
+        "tracedeck-home-mobile.png"
+      ],
+      [
+        "Look a little deeper",
+        "Explore battery history and usage estimates. Screen-time insights use optional Android Usage Access.",
+        "tracedeck-battery-mobile.png"
+      ],
+      [
+        "Check the essentials",
+        "Run guided display, sound, vibration and other supported checks, then confirm the result yourself.",
+        "tracedeck-checks-mobile.png"
+      ]
+    ],
+    "faq": [
+      [
+        "What does TraceDeck do?",
+        "TraceDeck Device Health Check is an Android diagnostics app with device information, battery insights, usage estimates, optional network speed tests and guided device checks."
+      ],
+      [
+        "Is the health score a hardware diagnosis?",
+        "No. It is a heuristic based on charge, storage, memory and temperature signals. It cannot measure battery capacity or predict hardware failure."
+      ],
+      [
+        "Why does screen time need Usage Access?",
+        "Android Usage Access lets TraceDeck estimate app usage from system usage events. This access is optional, and estimates may omit activity already in progress when a time window begins."
+      ],
+      [
+        "Does the network speed test use data?",
+        "Yes. The optional, user-started speed test connects to Cloudflare and transfers test data. It requires an internet connection."
+      ]
+    ],
+    "history": [
+      [
+        "1.1.0",
+        "Advertising and privacy controls",
+        [
+          "Added banner placements on Home and Insights, with consent-gated advertising.",
+          "Added an optional interstitial after a completed network speed test and privacy options where required."
+        ]
+      ],
+      [
+        "1.0.0",
+        "A clearer view of your device",
+        [
+          "Introduced the health dashboard, battery information, usage estimates and optional network speed tests.",
+          "Included guided device checks, local snapshot history and settings."
+        ]
+      ]
+    ]
+  },
+  {
+    "slug": "retro-arcade-hub",
+    "name": "Retro Arcade Hub",
+    "category": "Games",
+    "filter": "games",
+    "tag": "YOUR POCKET ARCADE",
+    "headline": "Classic energy.<br>A new high score.",
+    "description": "A collection of ten arcade games with neon artwork, local player profiles and campaigns. Built for a quick round or one more try.",
+    "icon": null,
+    "screen": "retro-hub.png",
+    "play": null,
+    "policy": "retro-arcade-hub-privacy.html",
+    "status": "In development",
+    "features": [
+      "Ten arcade games",
+      "Local player profiles",
+      "Campaign challenges"
+    ],
+    "note": "Development preview. Store availability and purchase activation have not been verified. Screenshots include test-build access that may differ from a release.",
+    "gallery": [
+      [
+        "retro-hub.png",
+        "Your pocket arcade",
+        "Retro Arcade Hub v0.7 game hub"
+      ],
+      [
+        "retro-library.png",
+        "Pick your next challenge",
+        "Retro Arcade Hub v0.7 game library"
+      ],
+      [
+        "retro-campaign.png",
+        "One more level",
+        "Retro Arcade Hub v0.7 campaign screen"
+      ]
+    ],
+    "gallerynote": "Actual v0.7 development screenshots. The documented v0.8.0 build expands three campaigns; screenshots here show the earlier interface. Test access is not a promise of release access.",
+    "steps": [
+      [
+        "Choose your game",
+        "Browse the arcade library, from Snake Classic and Brick Breaker to Alien Invasion and more.",
+        "retro-hub.png"
+      ],
+      [
+        "Make it yours",
+        "Use a local player profile to keep scores and campaign progress on your device.",
+        "retro-library.png"
+      ],
+      [
+        "Take the next challenge",
+        "Explore campaign stages or return to the original arcade modes. Controls are designed around touch and gestures.",
+        "retro-campaign.png"
+      ]
+    ],
+    "faq": [
+      [
+        "What is Retro Arcade Hub?",
+        "A native Android arcade project bringing ten games, neon artwork, local profiles, high scores and campaign challenges into one hub."
+      ],
+      [
+        "Can I download it from Google Play?",
+        "A verified public Google Play link is not available in this preview. Contact The App Brother for availability; this page does not offer an unverified download."
+      ],
+      [
+        "Does gameplay work offline?",
+        "Gameplay and bundled artwork work offline. Any purchase or restore flow requires Google Play connectivity and activation in the release configuration."
+      ],
+      [
+        "Does it have advertisements?",
+        "The documented campaign build contains no advertising SDK. Its monetization setup differs from DreamWisdom and TraceDeck; see its own privacy policy."
+      ]
+    ],
+    "history": [
+      [
+        "0.8.0",
+        "Campaign expansion",
+        [
+          "Expanded Snake Classic, Brick Breaker and Alien Invasion with varied 100-level campaigns.",
+          "Added chapter themes and mission-specific objectives while preserving local progress."
+        ]
+      ],
+      [
+        "0.7",
+        "Neon Cabinet",
+        [
+          "Introduced the neon cabinet presentation and bundled game artwork for the ten-game library."
+        ]
+      ],
+      [
+        "0.6.1",
+        "Dark Retro",
+        [
+          "Refined the dark arcade hub, game details, campaign and pause screens."
+        ]
+      ],
+      [
+        "0.6",
+        "Ten-game collection",
+        [
+          "Expanded the collection to ten arcade games with local scores and campaign challenges."
+        ]
+      ],
+      [
+        "0.5",
+        "Light Friends",
+        [
+          "Introduced a lighter character-led presentation, player screen and campaign preview."
+        ]
+      ],
+      [
+        "0.4",
+        "Retro Screens",
+        [
+          "Developed the arcade hub, game details, player settings and pause-screen presentation."
+        ]
+      ]
+    ]
+  }
+]
